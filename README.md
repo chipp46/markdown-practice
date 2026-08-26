@@ -8,8 +8,8 @@ Chelsea FC play in the **first division** of English football. The last trophy t
 | Name | Position |
 |---|---|
 |Reece James|DF|
-|Cole Palmer|FW|
 |Romeo Lavia|MD|
+|Cole Palmer|FW|
 
 ### Player Numbers
 1. Robert Sanchez
@@ -34,6 +34,7 @@ A code snippet using Chelsea that yields True in Python.
 fact = "Chelsea are the biggest club in London"
 print(bool(fact))
 ```
+---
 
 ![Tottenham Logo](https://1000logos.net/wp-content/uploads/2018/06/Tottenham-Hotspur-Logo.jpg)
 # Tottenham Hotspur
@@ -44,9 +45,9 @@ Tottenham Hotspur play in the **first division** of English football. The last t
 ## Players
 | Name | Position |
 |---|---|
-|Savio|FW|
-|Conor Gallagher|MD|
 |Kevin Danso|DF|
+|Conor Gallagher|MD|
+|Savio|FW|
 
 ### Player Numbers
 3. Andy Robertson
